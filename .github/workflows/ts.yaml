@@ -37,7 +37,7 @@ jobs:
       - run: pnpm test
       - run: pnpm build
 
-      - uses: int128/deployment-action@539ce4a59714b2191797665cd630ce1745674650 # v1.84.0
+      - uses: int128/deployment-action@005b62d45acb7fdb8654ee38d9506f20b6473465 # v1.85.0
       - name: e2e-test
         uses: ./
 
